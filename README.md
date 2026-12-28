@@ -10,10 +10,22 @@ I like figuring out what happens when something goes wrong. That started with a 
 
 <table>
 <tr>
-<td width="42%"><a href="https://github.com/sevenhiremath/self-healing-infrastructure"><img src="https://raw.githubusercontent.com/sevenhiremath/self-healing-infrastructure/main/docs/architecture.svg" width="340" alt="AWS request path across two availability zones"></a></td>
-<td><strong><a href="https://github.com/sevenhiremath/self-healing-infrastructure">Self healing infrastructure</a></strong><br><br>
-What survives a restart? I used systemd to restart Flask and Terraform to configure EC2 replacement. The local experiment shows why a healthy response can hide lost state.<br><br>
-<a href="https://github.com/sevenhiremath/self-healing-infrastructure#try-it-locally">Run the experiment</a> · <a href="https://github.com/sevenhiremath/self-healing-infrastructure/blob/main/terraform/main.tf">Read the Terraform</a></td>
+<td width="42%"><a href="https://github.com/sevenhiremath/twiggy-genie"><img src="https://raw.githubusercontent.com/sevenhiremath/twiggy-genie/main/docs/images/bill.png" width="340" alt="Twiggy Genie chat showing a food order with its full bill"></a></td>
+<td><strong><a href="https://github.com/sevenhiremath/twiggy-genie">Twiggy Genie</a></strong><br><br>
+A food ordering app you talk to. It finds a dish, builds the cart and waits for a yes before it orders. It got 47 of 52 eval tasks right and broke no diet, allergy or budget rules.<br><br>
+<a href="https://twiggy-genie-jet.vercel.app">Try the app</a> · <a href="https://github.com/sevenhiremath/twiggy-genie#eval-results">See the eval results</a></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://github.com/sevenhiremath/refund-consistency-lab"><img src="https://raw.githubusercontent.com/sevenhiremath/refund-consistency-lab/main/docs/screenshots/duplicate-notification.png" width="340" alt="One refund notified three times and confirmed once"></a></td>
+<td><strong><a href="https://github.com/sevenhiremath/refund-consistency-lab">Refund Consistency Lab</a></strong><br><br>
+A FastAPI service that keeps one record per refund when notifications repeat, arrive late or disagree. In the demo, a ₹300 refund is notified three times. The service confirms ₹300 and a naive version counts ₹900.<br><br>
+<a href="https://refund-consistency-lab.onrender.com">Try the demo</a> · <a href="https://github.com/sevenhiremath/refund-consistency-lab#domain-rules">Read the rules</a></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://github.com/sevenhiremath/blastradius"><img src="https://raw.githubusercontent.com/sevenhiremath/blastradius/main/docs/screenshots/overview.jpg" width="340" alt="BlastRadius tracing an alert through a service dependency graph"></a></td>
+<td><strong><a href="https://github.com/sevenhiremath/blastradius">BlastRadius</a></strong><br><br>
+Built for Graph Hacks 2026. It follows service dependencies in FalkorDB to find which customers an incident reaches and which deployment might have caused it. The demo data is synthetic.<br><br>
+<a href="https://github.com/sevenhiremath/blastradius/blob/main/docs/walkthrough.mp4">Watch the walkthrough</a> · <a href="https://github.com/sevenhiremath/blastradius/blob/main/docs/queries.cypher">Read the graph queries</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/sevenhiremath/incidentlens"><img src="https://raw.githubusercontent.com/sevenhiremath/incidentlens/main/docs/list-performance.svg" width="340" alt="PostgreSQL query count and response time comparison"></a></td>
@@ -22,13 +34,25 @@ A Django service that links failed checks, application errors and recovery event
 <a href="https://github.com/sevenhiremath/incidentlens/blob/main/docs/demo.md">See the outage walkthrough</a> · <a href="https://github.com/sevenhiremath/incidentlens/blob/main/docs/performance.md">Verify the numbers</a></td>
 </tr>
 <tr>
+<td width="42%"><a href="https://github.com/sevenhiremath/coverageproof"><img src="https://raw.githubusercontent.com/sevenhiremath/coverageproof/main/docs/screenshots/guided-demo.png" width="340" alt="CoverageProof showing answered and unanswered security checks"></a></td>
+<td><strong><a href="https://github.com/sevenhiremath/coverageproof">CoverageProof</a></strong><br><br>
+A security assessment report that also shows which checks never ran. Each live check needs a person to approve it, and the result goes into a PDF.<br><br>
+<a href="https://github.com/sevenhiremath/coverageproof/blob/main/samples/current-owned-http/assessment-nov9.pdf">Read a sample report</a> · <a href="https://github.com/sevenhiremath/coverageproof#application-workflow">See the workflow</a></td>
+</tr>
+<tr>
 <td><a href="https://github.com/sevenhiremath/edge-Interview-analysis-main-"><img src="https://raw.githubusercontent.com/sevenhiremath/edge-Interview-analysis-main-/main/docs/dashboard.jpg" width="340" alt="Interview dashboard with fictional sample data"></a></td>
 <td><strong><a href="https://github.com/sevenhiremath/edge-Interview-analysis-main-">Edge Interview Analytics</a></strong><br><br>
-My final year project runs on a CPU. It lines up transcript words with speaker segments so an interviewer’s question and a candidate’s answer can be measured separately. The preview uses fictional data.<br><br>
+My final year project runs on a CPU. It lines up transcript words with speaker segments so an interviewer's question and a candidate's answer can be measured separately. The preview uses fictional data.<br><br>
 <a href="https://github.com/sevenhiremath/edge-Interview-analysis-main-#how-a-word-gets-a-speaker">Follow one word</a> · <a href="https://github.com/sevenhiremath/edge-Interview-analysis-main-/blob/main/scripts/check_alignment.py">Inspect the tests</a></td>
 </tr>
 </table>
 
-## Earlier work
+## More projects
 
-[Speech prototype with Vosk](https://github.com/sevenhiremath/edge-interview-analytics-prototype) · [Flutter contacts app](https://github.com/sevenhiremath/contacts-app-flutter)
+| Project | What it is |
+| --- | --- |
+| [Self healing infrastructure](https://github.com/sevenhiremath/self-healing-infrastructure) | Restarts Flask with systemd and replaces EC2 instances with Terraform. The [local experiment](https://github.com/sevenhiremath/self-healing-infrastructure#try-it-locally) shows what a restart loses. |
+| [RepairSlip](https://github.com/sevenhiremath/repairslip) | Turns a spoken phone repair handover into a numbered receipt. |
+| [Kubernetes reliability lab](https://github.com/sevenhiremath/kube_reliability_lab) | Tests a failed rollout and the rollback. |
+| [Speech prototype with Vosk](https://github.com/sevenhiremath/edge-interview-analytics-prototype) | The earlier version of Edge Interview Analytics. |
+| [Flutter contacts app](https://github.com/sevenhiremath/contacts-app-flutter) | Practice app for adding, searching and favouriting contacts. |
