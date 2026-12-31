@@ -16,10 +16,10 @@ A food ordering app you talk to. It finds a dish, builds the cart and waits for 
 <a href="https://twiggy-genie-jet.vercel.app">Try the app</a> · <a href="https://github.com/sevenhiremath/twiggy-genie#eval-results">See the eval results</a></td>
 </tr>
 <tr>
-<td width="42%"><a href="https://github.com/sevenhiremath/refund-consistency-lab"><img src="https://raw.githubusercontent.com/sevenhiremath/refund-consistency-lab/main/docs/screenshots/duplicate-notification.png" width="340" alt="One refund notified three times and confirmed once"></a></td>
-<td><strong><a href="https://github.com/sevenhiremath/refund-consistency-lab">Refund Consistency Lab</a></strong><br><br>
-A FastAPI service that keeps one record per refund when notifications repeat, arrive late or disagree. In the demo, a ₹300 refund is notified three times. The service confirms ₹300 and a naive version counts ₹900.<br><br>
-<a href="https://refund-consistency-lab.onrender.com">Try the demo</a> · <a href="https://github.com/sevenhiremath/refund-consistency-lab#domain-rules">Read the rules</a></td>
+<td width="42%"><a href="https://github.com/sevenhiremath/refund-consistency-lab"><img src="https://raw.githubusercontent.com/sevenhiremath/refund-consistency-lab/main/docs/screenshots/desk.png" width="340" alt="HISAAB refund desk showing refunds that need an answer alongside paid and pending ones"></a></td>
+<td><strong><a href="https://github.com/sevenhiremath/refund-consistency-lab">HISAAB (Refund Consistency Lab)</a></strong><br><br>
+A refund desk for small online stores. It sends each refund once even if someone clicks twice or the server crashes after paying, and asks a person when the provider sends conflicting answers.<br><br>
+<a href="https://refund-consistency-lab.onrender.com">Try the demo</a> · <a href="https://github.com/sevenhiremath/refund-consistency-lab#how-it-works">How it works</a></td>
 </tr>
 <tr>
 <td width="42%"><a href="https://github.com/sevenhiremath/blastradius"><img src="https://raw.githubusercontent.com/sevenhiremath/blastradius/main/docs/screenshots/overview.jpg" width="340" alt="BlastRadius tracing an alert through a service dependency graph"></a></td>
