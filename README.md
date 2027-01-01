@@ -10,7 +10,7 @@ I like figuring out what happens when something goes wrong. That started with a 
 
 <table>
 <tr>
-<td width="42%"><a href="https://github.com/sevenhiremath/twiggy-genie"><img src="https://raw.githubusercontent.com/sevenhiremath/twiggy-genie/main/docs/images/bill.png" width="340" alt="Twiggy Genie chat showing a food order with its full bill"></a></td>
+<td width="42%"><a href="https://github.com/sevenhiremath/twiggy-genie"><img src="https://raw.githubusercontent.com/sevenhiremath/twiggy-genie/main/docs/images/home.jpg" width="340" alt="The first screen of Twiggy Genie, with photos to pick a kind of food and a button that lets AI help"></a></td>
 <td><strong><a href="https://github.com/sevenhiremath/twiggy-genie">Twiggy Genie</a></strong><br><br>
 A food ordering app you talk to. It finds a dish, builds the cart and waits for a yes before it orders. It got 47 of 52 eval tasks right and broke no diet, allergy or budget rules.<br><br>
 <a href="https://twiggy-genie-jet.vercel.app">Try the app</a> · <a href="https://github.com/sevenhiremath/twiggy-genie#eval-results">See the eval results</a></td>
